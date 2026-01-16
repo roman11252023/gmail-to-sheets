@@ -1,0 +1,27 @@
+# Google API credentials (CRITICAL - NEVER COMMIT)
+credentials/
+token*.pickle
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Proof video (large file)
+proof/demo.mp4
